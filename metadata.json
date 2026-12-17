@@ -1,0 +1,8 @@
+{
+  "name": "AdGenius AI Labs",
+  "description": "Ekosistem aplikasi produktivitas AI praktis dan terjangkau untuk UMKM, afiliator, guru, freelancer, dan masyarakat Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
